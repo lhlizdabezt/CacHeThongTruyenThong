@@ -6,11 +6,17 @@ Course exercises and a Group 6 optical communication seminar from the Faculty of
 
 [Seminar report (PDF)](seminar/Optical-Communication-Systems.pdf) · [Editable report (Word)](seminar/Optical-Communication-Systems.docx)
 
+[Seminar slides (PowerPoint)](seminar/Optical-Communication-Systems-Slides.pptx) · [Slide preview (PDF)](seminar/Optical-Communication-Systems-Slides.pdf)
+
 The seminar connects electrical signaling and on-off keying to intensity modulation and direct detection in fiber. It compares multimode and single-mode fiber, distinguishes attenuation from dispersion, and explains how transceivers and passive optical networks change the link budget.
 
 The worked 40 km single-mode example computes a 10.5 dB path loss and a received power of −10.5 dBm under the report assumptions. With a 3 dB reserve, 1.5 dB remains above receiver sensitivity. Timing and pulse spreading require a separate check at the operating symbol rate. The report presents this as an analytical example.
 
 ![Point-to-point intensity modulation and direct detection signal chain](seminar/figures/optical_chain.png)
+
+The English presentation credits the four Group 6 authors and includes editable slide text and speaker notes. Open slide 5 for the power budget and slide 6 for the symbol-rate and bandwidth check.
+
+![Slide 5 with the loss calculation and 1.5 dB margin for the illustrative 40 km link](seminar/figures/link-budget-preview.png)
 
 ## Worked exercises
 
