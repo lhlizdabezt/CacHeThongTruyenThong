@@ -2,6 +2,14 @@
 
 Course exercises and a Group 6 optical communication seminar from the Faculty of Electronics and Telecommunications at the University of Science, Vietnam National University Ho Chi Minh City, 2026.
 
+## Communication systems study guide
+
+[Study guide, 86 pages](study-guide/Communication-Systems-Study-Guide.pdf) · [Quick reference, 10 pages](study-guide/Communication-Systems-Quick-Reference.pdf) · [English reading guide and reproducible example](study-guide/README.md)
+
+The study guide connects sampling, baseband signaling, passband modulation, information theory, and error-control coding. Pages 75–77 contain 30 original practice questions in English. The worked solutions and technical notes retain the course language.
+
+In the [ADC-to-QPSK example](study-guide/check_signal_chain.py), padding each 8-bit sample to three 3-bit blocks before coding changes the symbol rate. The script checks all nine transmitted phases and the resulting 11.7 kHz bandwidth.
+
 ## Optical Communication Systems
 
 [Seminar report (PDF)](seminar/Optical-Communication-Systems.pdf) · [Editable report (Word)](seminar/Optical-Communication-Systems.docx)
